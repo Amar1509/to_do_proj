@@ -1,10 +1,8 @@
-FROM python:3.11-slim
+FROM python:3.10-slim
 
-WORKDIR /app
+WORKDIR /data
 
-COPY requirements.txt .
-
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir django==3.2
 
 COPY . .
 
